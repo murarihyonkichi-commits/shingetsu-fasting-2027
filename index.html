@@ -38,7 +38,7 @@
 
   /* はじめの画面：新月の輪 */
   .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#bdd5ee 0%,#dfeaf6 42%,#fdf6e6 82%,#fff 100%);text-align:center}
-  .hero-in{position:relative;min-height:min(100svh,860px);padding:56px 24px 64px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .hero-in{position:relative;padding:64px 24px 56px;display:flex;flex-direction:column;align-items:center;justify-content:center}
   .moon{position:relative;width:min(560px,88vw);aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:50%;
     background:radial-gradient(circle,#fff 0%,rgba(255,255,255,.82) 62%,rgba(255,255,255,.55) 100%);
     box-shadow:0 0 0 1.5px #d8b65f,0 0 46px 10px rgba(255,238,190,.95),0 0 130px 40px rgba(255,255,255,.75)}
@@ -53,6 +53,11 @@
   .hero .btn,.hero .under{position:relative;z-index:1}
   .hero .btn{margin-top:40px}
   .under{font-size:14.5px;color:var(--soft);margin-top:12px;line-height:1.8}
+
+  /* 4コマ漫画 */
+  .manga{padding:8px 0 24px}
+  .manga .wrap{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:616px}
+  .manga img{width:100%;height:auto;border-radius:8px;border:1px solid #e8dcc6}
 
   /* こんな方へ */
   .talk{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:center}
@@ -129,7 +134,9 @@
   @media (max-width:760px){
     section{padding:72px 0}
     .wrap{padding:0 22px}
-    .hero-in{padding:36px 16px 52px}
+    .hero-in{padding:44px 16px 40px}
+    .manga{padding:0}
+    .manga .wrap{grid-template-columns:min(66vw,260px);justify-content:center;gap:8px;padding:0}
     .talk,.host{grid-template-columns:1fr;gap:36px}
     .talk .txt{order:-1}
     .talk img{max-width:340px;margin:0 auto}
@@ -165,6 +172,14 @@
 </header>
 
 <main>
+  <section class="manga" aria-label="4コマ漫画">
+    <div class="wrap">
+      <img src="manga-1.jpg" width="1120" height="1250" alt="ファスティングが気になる女性。やってみたいけど、ひとりだと不安だなあ">
+      <img src="manga-2.jpg" width="1120" height="1250" alt="新月ファスティングを見つける。みんなで一緒にやるんだ！それなら、私にもできるかも">
+      <img src="manga-3.jpg" width="1120" height="1250" alt="新月の日。みんなも、一緒にやってる。ひとりじゃないって、心強いな">
+      <img src="manga-4.jpg" width="1120" height="1250" alt="次の日の夜、Zoomで振り返り会。みんなと一緒だから、怖くなかったです！">
+    </div>
+  </section>
   <section>
     <div class="wrap talk">
       <img src="sky-drink.jpg" alt="青空を背景に、ドリンクの入ったグラスを持つ手" loading="lazy">
